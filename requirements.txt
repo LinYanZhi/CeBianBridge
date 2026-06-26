@@ -1,0 +1,13 @@
+# MCP 框架
+fastmcp>=2.0
+
+# Web 服务
+uvicorn>=0.30
+starlette>=0.38
+
+# Windows 系统交互
+pywin32>=306
+
+# 文件处理
+Pillow>=10.0
+openpyxl>=3.0
